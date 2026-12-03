@@ -16,7 +16,32 @@ I work on retrieval, multi-agent systems, LLM inference, MCP security, and FastA
 This profile is the entry point to my systems lab. Open the control room to inspect
 architectures, step through project workflows, and test a prompt-injection policy.
 
-### 01 / Agent registry
+### 01 / Shipping now
+
+Open-source projects you can install or run today. Each has issues labelled
+`good first issue` if you'd like to contribute.
+
+| Project | What it does | Try it |
+| :--- | :--- | :--- |
+| **[strands-lancedb-memory](https://github.com/Shreyas652/strands-lancedb-memory)** | Persistent local memory for Strands Agents, on [PyPI](https://pypi.org/project/strands-lancedb-memory/). | `pip install strands-lancedb-memory` |
+| **[langgraph-lancedb-memory](https://github.com/Shreyas652/langgraph-lancedb-memory)** | Long-term memory for LangGraph agents in embedded LanceDB. 6.2% → 70.2% answer accuracy on LongMemEval-S. | No-key demo in the README |
+| **[pr-radar](https://github.com/Shreyas652/pr-radar)** | See competing PRs, unclaimed issues and conflict hotspots before you open a PR. CLI and GitHub Action. | `uses: Shreyas652/pr-radar@v0.3.0` |
+| **[DecompilAI](https://github.com/Shreyas652/DecompilAI)** | Checks that AI-decompiled C behaves like the original function, not just that it compiles. | Docker, see the README |
+
+**Upstream contributions**
+
+- **NVIDIA/TensorRT-LLM**: [enable FP8 KV multi-block XQA on SM89](https://github.com/NVIDIA/TensorRT-LLM/pull/23000)
+- **BerriAI/litellm**: [discover schema-compatible MCP tool workflows](https://github.com/BerriAI/litellm/pull/54770)
+- **ml-explore/mlx-lm**: [`--max-kv-size` support for the server](https://github.com/ml-explore/mlx-lm/pull/2114)
+- **intel/llvm**: [opt-in PGO build workflow for SYCL](https://github.com/intel/llvm/pull/23661)
+- **microsoft/agent-governance-toolkit**: [harden v4 rule migration](https://github.com/microsoft/agent-governance-toolkit/pull/4421)
+- **lancedb/vectordb-recipes**: [LangGraph + LanceDB long-term memory recipe](https://github.com/lancedb/vectordb-recipes/pull/365)
+- **traceroot-ai/traceroot**: detector filters ([#3087](https://github.com/traceroot-ai/traceroot/pull/3087), [#3088](https://github.com/traceroot-ai/traceroot/pull/3088))
+- **pollen-robotics/microduck**: [session-safe pet-detect training](https://github.com/pollen-robotics/microduck/pull/452)
+- **agentvivekkumar/dontbemichael**: merged mail fixes ([#283](https://github.com/agentvivekkumar/dontbemichael/pull/283), [#286](https://github.com/agentvivekkumar/dontbemichael/pull/286))
+
+<details>
+<summary><b>Earlier builds and demos</b></summary>
 
 | Module | Mission | Availability |
 | :--- | :--- | :--- |
@@ -28,6 +53,8 @@ architectures, step through project workflows, and test a prompt-injection polic
 
 The control room's walkthroughs illustrate documented or explicitly conceptual flows.
 Module labels describe portfolio availability, not production uptime.
+
+</details>
 
 ### 02 / Attack my agent
 
